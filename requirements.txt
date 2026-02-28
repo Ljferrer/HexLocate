@@ -1,0 +1,7 @@
+rockpool[all]
+torch
+einops
+tqdm
+transformers
+
+
